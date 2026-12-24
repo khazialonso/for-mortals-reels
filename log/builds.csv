@@ -73,3 +73,5 @@
 2026-12-22 12:01;ai;34;собран 25.7 c reel-ai-34-20261222-1204
 2026-12-23 11:47;biz;38;собран 23.6 c reel-biz-38-20261223-1148
 2026-12-23 11:47;ai;35;собран 26.3 c reel-ai-35-20261223-1150
+2026-12-24 11:54;biz;39;ошибка: ElevenLabs: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/3EuKHIEZbSzrHGNmdYsx/with-timestamps
+2026-12-24 11:54;ai;36;ошибка: ElevenLabs: 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/kwajW3Xh5svCeKU5ky2S/with-timestamps
